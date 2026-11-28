@@ -1,4 +1,4 @@
-﻿package com.rafael.proffy.ui.home
+package com.rafael.proffy.ui.home
 
 import android.content.Intent
 import android.os.Bundle
