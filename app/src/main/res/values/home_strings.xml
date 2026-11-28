@@ -1,0 +1,10 @@
+﻿<resources>
+    <string name="home_profile">Rafael Rocha</string>
+    <string name="home_logout">Sair</string>
+    <string name="home_welcome">Seja bem-vindo.</string>
+    <string name="home_prompt">O que deseja fazer?</string>
+    <string name="home_study">Estudar</string>
+    <string name="home_teach">Dar aulas</string>
+    <string name="home_teach_unavailable">Esta opção ainda não está disponível.</string>
+    <string name="home_connections">Total de 285 conexões\njá realizadas</string>
+</resources>
